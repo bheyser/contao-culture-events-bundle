@@ -54,7 +54,7 @@ class CultureEventsTripsController extends AbstractFrontendModuleController
         $services['contao.framework'] = ContaoFramework::class;
         $services['database_connection'] = Connection::class;
         $services['contao.routing.scope_matcher'] = ScopeMatcher::class;
-        $services['security.helper'] = Security::class;
+        //$services['security.helper'] = Security::class;
         $services['translator'] = TranslatorInterface::class;
 
         return $services;
@@ -101,7 +101,7 @@ class CultureEventsTripsController extends AbstractFrontendModuleController
         }
 
         $template->listingItems = $items;
-        
+
         return $template->getResponse();
     }
 }

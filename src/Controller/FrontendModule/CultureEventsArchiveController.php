@@ -64,7 +64,7 @@ class CultureEventsArchiveController extends AbstractFrontendModuleController
         $services['contao.framework'] = ContaoFramework::class;
         $services['database_connection'] = Connection::class;
         $services['contao.routing.scope_matcher'] = ScopeMatcher::class;
-        $services['security.helper'] = Security::class;
+        //$services['security.helper'] = Security::class;
         $services['translator'] = TranslatorInterface::class;
 
         return $services;
