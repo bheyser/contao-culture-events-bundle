@@ -48,6 +48,11 @@ class CultureEventsModel extends Model
             self::$publishedEventsCache = self::findBy(
                 ['publishingDate <= ?', 'archiveDate > ?'], [$nowTS, $nowTS]
             );
+
+            if( self::$publishedEventsCache === null )
+            {
+                self::$publishedEventsCache = new Collection([], self::$strTable);
+            }
         }
 
         return self::$publishedEventsCache;
